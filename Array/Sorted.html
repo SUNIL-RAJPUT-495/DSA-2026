@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr1 = [10, 20, 30, 40];
+        let arr2 = [10, 50, 30, 40];
+        
+        // for(let i=0;i<arr1.length;i++){
+        //     if(arr1[i]>arr1[i+1]){
+        //         console.log("arr1 is sorted "+false)
+        //         break
+        //     }
+        // }
+        // console.log("arr1 is sorted "+true)
+        //  for(let i=0;i<arr2.length;i++){
+        //     if(arr2[i]>arr2[i+1]){
+        //         console.log("arr2 is sorted "+false)
+        //         break;
+        //     }
+        // }
+
+
+        let sorted= true;
+        for(let i=0;i<=arr2.length;i++){
+            if(arr2[i]>arr2[i+1]){
+                sorted=false
+                break;
+            }
+        }
+        console.log(sorted)
+
+
+
+
+
+        
+    </script>
+</body>
+</html>

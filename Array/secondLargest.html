@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let arr = [10, 5, 20, 8, 12];
+        let largest = arr[0]
+        let secondlargest = arr[0]
+        for (let i = 0; i < arr.length; i++) {
+            if (arr[i] > largest) {
+                largest = arr[i]
+               
+            };
+        }
+        for (let x = 0; x < arr.length; x++) {
+            if (arr[x] > secondlargest && arr[x] != largest) {
+                secondlargest = arr[x]
+            }
+        }
+
+        console.log(secondlargest)
+    </script>
+</body>
+
+</html>
